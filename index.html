@@ -9,38 +9,41 @@
 <meta property="og:description" content="お腹ぽっこり・下半身ぽっちゃり・上半身がっちり。太り方タイプ別に、何を食べたら痩せるかがわかります。">
 <meta property="og:image" content="https://yoshimin3.github.io/taikei-merumaga/img/00.png">
 <meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@700;900&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#fff;color:#4a2a22;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",Meiryo,sans-serif;font-size:22px;font-weight:700;line-height:1.95;-webkit-text-size-adjust:100%;word-break:auto-phrase;overflow-wrap:anywhere}
+.page{max-width:620px;margin:0 auto;box-shadow:0 0 30px rgba(0,0,0,.08)}
+.serif,h1,.big,.change h2,.prof h2,.prof .name,.prof .hist h3,.ba{font-family:"Noto Serif JP","Hiragino Mincho ProN",serif}
+body{margin:0;background:#fff;color:#4a2a22;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",Meiryo,sans-serif;font-size:21px;font-weight:700;line-height:1.75;-webkit-text-size-adjust:100%;word-break:auto-phrase;overflow-wrap:anywhere}
 img{max-width:100%;height:auto;display:block;margin:0 auto}
-.wrap{max-width:940px;margin:0 auto;padding:0 20px}
+.wrap{margin:0 auto;padding:0 20px}
 .hero{background:#fff;padding:20px 0 0}
 .hero img{max-width:940px;width:100%}
-h1{font-size:clamp(22px,4.6vw,32px);line-height:1.5;text-align:center;color:#f7931e;margin:28px 0 10px;font-weight:800;text-wrap:balance}
+h1{font-size:clamp(26px,6.4vw,38px);line-height:1.5;text-align:center;color:#f7931e;margin:28px 0 10px;font-weight:800;text-wrap:balance}
 .checks{list-style:none;margin:18px auto 30px;padding:0;max-width:420px;font-size:26px;font-weight:900}
 .checks li{padding:2px 0}
 p{margin:0 0 1.2em;text-wrap:pretty}
 .c{text-align:center}
-.lead{max-width:660px;margin:0 auto}
+.lead{max-width:560px;margin:0 auto}
 .btnbox{text-align:center;margin:30px 0 40px}
 .btn{display:inline-block;background:#f7931e;color:#fff;text-decoration:none;font-weight:800;font-size:clamp(18px,4.8vw,26px);font-weight:900;line-height:1.5;padding:22px 34px;border-radius:60px;box-shadow:0 6px 0 #c9700a;max-width:100%}
 .btn:active{transform:translateY(3px);box-shadow:0 3px 0 #c9700a}
 .chap{background:#faf0dc;padding:30px 0}
 .days{background:#fffbe8;padding:30px 0 10px}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:940px;margin:20px auto 0;padding:0 10px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;max-width:940px;margin:20px auto 0;padding:0 10px}
 .grid img{width:100%}
 .worry{background:#fff;padding:36px 0 0}
 .story{background:#f9f3ea;padding:0 0 40px}
 .story .lead{padding-top:20px}
 .three{background:#fff;padding:30px 0}
-.row3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:760px;margin:20px auto 0;padding:0 14px}
+.row3{display:grid;grid-template-columns:1fr;gap:14px;max-width:260px;margin:20px auto 0;padding:0 14px}
 .change{background:#fffbe8;padding:36px 0 10px}
 .change h2{text-align:center;color:#f7931e;font-size:clamp(28px,6vw,38px);margin:0 0 20px;font-weight:800}
-.ba{text-align:center;font-weight:900;font-size:34px;color:#f26b00;margin:6px 0 24px;line-height:1.5}
+.ba{text-align:center;font-weight:900;font-size:40px;color:#f26b00;margin:6px 0 24px;line-height:1.5}
 .ba img{max-width:486px;width:100%;margin-bottom:6px}
 .prof{background:linear-gradient(rgba(255,255,255,.55),rgba(255,255,255,.55)),url(img/22.jpg) center/cover no-repeat;padding:40px 0 50px}
-.prof .box{display:flex;gap:30px;align-items:center;max-width:860px;margin:0 auto;padding:0 20px}
-.prof .ph{flex:0 0 290px}
+.prof .box{display:flex;flex-direction:column;gap:18px;align-items:center;max-width:860px;margin:0 auto;padding:0 20px}
+.prof .ph{width:70%}
 .prof .ph img{border-radius:12px}
 .prof h2{font-size:clamp(22px,5vw,28px);line-height:1.6;margin:0 0 12px;color:#f7931e;font-weight:800}
 .prof .name{font-size:30px;font-weight:900;margin:0 0 10px}.prof .box>div:last-child{background:rgba(255,255,255,.9);border-radius:12px;padding:18px 20px}
@@ -48,13 +51,13 @@ p{margin:0 0 1.2em;text-wrap:pretty}
 .prof .hist h3{margin:0 0 10px;color:#f7931e;font-size:28px;font-weight:800}
 footer{text-align:center;font-size:14px;padding:20px;color:#8a6a5a;font-weight:500}
 .nb{display:inline-block}
-.big{font-size:30px;font-weight:900;line-height:1.6;color:#f7931e}
+.big{font-size:32px;font-weight:900;line-height:1.5;color:#f7931e}
 .dk{color:#4a2a22}
 .mk{background:linear-gradient(transparent 58%,#ffe45c 58%);font-weight:900}
 .em{color:#f26b00;font-weight:900}
-.sec p{margin:0 0 1.9em;line-height:1.85;text-align:left}.sec p.c{text-align:center}.sec p.big{line-height:1.55}
+.sec p{margin:0 0 1.6em;line-height:1.75;text-align:left}.sec p.c{text-align:center}.sec p.big{line-height:1.5;margin:1.4em 0}
 @media(max-width:700px){
-body{font-size:20.5px}.wrap{padding:0 14px}.big{font-size:27px!important}
+body{font-size:20px}.wrap{padding:0 14px}.big{font-size:28px!important}
 .grid{grid-template-columns:repeat(2,1fr)}
 .row3{grid-template-columns:1fr;max-width:260px}
 .prof .box{flex-direction:column;gap:18px}
@@ -64,6 +67,7 @@ body{font-size:20.5px}.wrap{padding:0 14px}.big{font-size:27px!important}
 </style>
 </head>
 <body>
+<div class="page">
 
 <div class="hero">
   <img src="img/00.png" alt="今ならメルマガ登録で 何を食べたら痩せるかわかる 太り方タイプ別診断チェックシート 無料プレゼント！">
@@ -156,6 +160,7 @@ body{font-size:20.5px}.wrap{padding:0 14px}.big{font-size:27px!important}
   </div>
 </div>
 
+</div>
 <footer>©2022 bibalance. All Rights Reserved.</footer>
 </body>
 </html>
